@@ -8,10 +8,10 @@
    docs/主板介绍/2.主板介绍.md
    docs/主板介绍/3.资料下载.md
    docs/主板介绍/4.常见问题解答.md
-   docs/5.Arduino C 教程 Windows 系统
-   docs/6.Arduino C 教程 树莓派 系统
-   docs/7.Mixly 教程
-   docs/8.Python 教程
+   docs/Arduino/5.Arduino C 教程.rst
+   docs/Mixly/6.Mixly 教程.rst
+   docs/Python/7.Python 教程.rst
+
 
 
 
